@@ -1,3 +1,4 @@
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <l:lexis xmlns="http://www.w3.org/1999/xhtml" xmlns:l="about:lexisml?lexis" xml:lang="en">
     <l:meta type="title">Sample Lexis</meta>
@@ -6,3 +7,4 @@
     <!--  Multiple <meta type="splash"> elements are allowed  -->
     <l:item lemma="sample item" src="sample-item.xml"/>
 </l:lexis>
+```

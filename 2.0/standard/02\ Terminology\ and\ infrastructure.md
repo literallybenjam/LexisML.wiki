@@ -170,19 +170,19 @@ If a [**default value**][ATTRIBUTES] is not given and the [**initial value**][TE
 This document reserves the [**URL**][DEPENDENCY] `about:lexisml` as **_the LexisML namespace_**.
 It is recommended that web browsers and other LexisML processors display a page with information about supported features upon accessing this [**URL**][DEPENDENCY].
 
-[ATTRIBUTES]: 02%20Terminology%20and%20infrastructure.md#attributes "02 Terminology and infrastructure § microsyntaxes and idioms § attributes"
-[CONFORMANCE]: 02%20Terminology%20and%20infrastructure.md#conformance "02 Terminology and infrastructure § conformance"
-[DEPENDENCY]: 02%20Terminology%20and%20infrastructure.md#dependency "02 Terminology and infrastructure § dependency"
+[ATTRIBUTES]: 02-Terminology-and-infrastructure.md#attributes "02 Terminology and infrastructure § microsyntaxes and idioms § attributes"
+[CONFORMANCE]: 02-Terminology-and-infrastructure.md#conformance "02 Terminology and infrastructure § conformance"
+[DEPENDENCY]: 02-Terminology-and-infrastructure.md#dependency "02 Terminology and infrastructure § dependency"
 [KEYWORDS]: http://tools.ietf.org/html/rfc2119 "Key words for use in RFCs to Indicate Requirement Levels"
-[IDIOMS]: 02%20Terminology%20and%20infrastructure.md#mircosyntaxes-and-idioms "02 Terminology and infrastructure § microsyntaxes and idioms"
-[LEXISML]: 06%20The%20LexisML%20Syntax.md "06 The LexisML Syntax"
-[LEXISMD]: 07%20The%20LexisMD%20Syntax.md "07 The LexisMD Syntax"
+[IDIOMS]: 02-Terminology-and-infrastructure.md#mircosyntaxes-and-idioms "02 Terminology and infrastructure § microsyntaxes and idioms"
+[LEXISML]: 06-The-LexisML-Syntax.md "06 The LexisML Syntax"
+[LEXISMD]: 07-The-LexisMD-Syntax.md "07 The LexisMD Syntax"
 [MIME]: http://tools.ietf.org/html/rfc2046 "Multipurpose Internet Mail Extensions (MIME) Part Two: Media Types"
-[NAMESPACES]: 02%20Terminology%20and%20infrastructure.md#namespaces "02 Terminology and infrastructure § namespaces"
-[STRINGS]: 02%20Terminology%20and%20infrastructure.md#strings "02 Terminology and infrastructure § microsyntaxes and idioms § strings"
-[TERMS]: 02%20Terminology%20and%20infrastructure.md#terminology "02 Terminology and infrastructure § terminology"
+[NAMESPACES]: 02-Terminology-and-infrastructure.md#namespaces "02 Terminology and infrastructure § namespaces"
+[STRINGS]: 02-Terminology-and-infrastructure.md#strings "02 Terminology and infrastructure § microsyntaxes and idioms § strings"
+[TERMS]: 02-Terminology-and-infrastructure.md#terminology "02 Terminology and infrastructure § terminology"
 [UNICODE]: http://www.unicode.org/versions/latest/ "The Unicode Standard"
 [URL]: http://www.w3.org/TR/url/ "URL"
-[TYPOGRAPHY]: 01%20Introduction.md#typographic-conventions
+[TYPOGRAPHY]: 01-Introduction.md#typographic-conventions
 [XML]: http://www.w3.org/TR/REC-xml/ "Extensible Markup Language (XML) 1.0 (Fifth Edition)"
 [XMLNS]: http://www.w3.org/TR/xml-names/ "Namespaces in XML 1.0 (Third Edition)"

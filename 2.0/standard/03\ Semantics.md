@@ -13,9 +13,9 @@ This section provides an overview of many of the semantic terms used in this spe
 
 > __[**LexisML fragments**][TERMS] who use these features in ways other than for their appropriate semantic purposes are [**non-conforming**][TERMS].__
 
-[DEPENDENCY]: 02%20Terminology%20and%20infrastructure.md#dependency "02 Terminology and infrastructure § dependency"
-[MODELS]: 03%20Semantics.md#content-models "03 Semantics § content models"
-[TERMS]: 02%20Terminology%20and%20infrastructure.md#terminology "02 Terminology and infrastructure § terminology"
+[DEPENDENCY]: 02-Terminology-and-infrastructure.md#dependency "02 Terminology and infrastructure § dependency"
+[MODELS]: 03-Semantics.md#content-models "03 Semantics § content models"
+[TERMS]: 02-Terminology-and-infrastructure.md#terminology "02 Terminology and infrastructure § terminology"
 
 ###  contents:  ###
 

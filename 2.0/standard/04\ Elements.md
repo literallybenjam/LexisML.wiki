@@ -81,6 +81,6 @@ The [**value**][TERMS] of the `href` [**attribute**][TERMS], if [**present**][T
 The `<reference>` element references an [`<entry>`](#the-entry-element) element.
 Its [**contents**][TERMS] must be a [**string**][DEPENDENCY], which must match the contents of a [`<form>`](#the-form-element) [**child element**][TERMS] of some [`<entry>`](#the-entry-element).
 
-[ATTRIBUTES]: 02%20Terminology%20and%20infrastructure.md#attributes "02 Terminology and infrastructure § microsyntaxes and idioms § attributes"
-[DEPENDENCY]: 02%20Terminology%20and%20infrastructure.md#dependency "02 Terminology and infrastructure § dependency"
-[TERMS]: 02%20Terminology%20and%20infrastructure.md#terminology "02 Terminology and infrastructure § terminology"
+[ATTRIBUTES]: 02-Terminology-and-infrastructure.md#attributes "02 Terminology and infrastructure § microsyntaxes and idioms § attributes"
+[DEPENDENCY]: 02-Terminology-and-infrastructure.md#dependency "02 Terminology and infrastructure § dependency"
+[TERMS]: 02-Terminology-and-infrastructure.md#terminology "02 Terminology and infrastructure § terminology"

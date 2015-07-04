@@ -1,3 +1,4 @@
+```xml
 <?xml version="1.0" encoding="utf-8"?>
 <l:word xmlns="http://www.w3.org/1999/xhtml" xmlns:l="about:lexisml?word" xml:lang="en">
     <!--  Note that only HTML elements which can be considered phrasing content are allowed in LexisML documents  -->
@@ -17,3 +18,4 @@
     </l:entry>
     <!--  Multiple entries can be used for separate lexemes with the same lemma  -->
 </l:word>
+```

@@ -22,14 +22,14 @@ __The LexisML Version 2.0 Specification is still very much under development and
 
 ##  Table of Contents  ##
 
-01. [Introduction](01%20Introduction.md)
-02. [Terminology and infrastructure](02%20Terminology%20and%20infrastructure.md)
-03. [Semantics](03%20Semantics.md)
-04. [Elements](04%20Elements.md)
-05. [Processing](05%20Processing.md)
-06. [The LexisML Syntax](06%20The%20LexisML%20Syntax.md)
-07. [The LexisMD Syntax](07%20The%20LexisMD%20Syntax.md)
-08. [Errata](08%20Errata.md)
+01. [Introduction](01-Introduction.md)
+02. [Terminology and infrastructure](02-Terminology-and-infrastructure.md)
+03. [Semantics](03-Semantics.md)
+04. [Elements](04-Elements.md)
+05. [Processing](05-Processing.md)
+06. [The LexisML Syntax](06-The-LexisML-Syntax.md)
+07. [The LexisMD Syntax](07-The-LexisMD-Syntax.md)
+08. [Errata](08-Errata.md)
 
 
 [BENJAM]: http://benjam.xyz/
